@@ -23,7 +23,7 @@
 ## 데일리 스크럼 📅 
 | Week | Day1 | Day2 | Day3 | Day4 | Day5 |
 |------|------|------|------|------|------|
-| Week 1 |[w1-d1](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#week1-day2-118%ED%99%94-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|||||
+| Week 1 ||[w1-d2](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#week1-day2-118%ED%99%94-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)||||
 | Week 2 ||||||
 | Week 3 ||||||
 | Week 4 ||||||

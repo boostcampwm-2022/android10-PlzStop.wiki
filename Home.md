@@ -12,7 +12,7 @@
 
 - [데일리 스크럼, 코드쉐어 진행 방식](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC,-%EC%BD%94%EB%93%9C%EC%89%90%EC%96%B4-%EC%A7%84%ED%96%89-%EB%B0%A9%EC%8B%9D)
 
-- [커밋, Branch 컨벤션](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC,-%EC%BD%94%EB%93%9C%EC%89%90%EC%96%B4-%EC%A7%84%ED%96%89-%EB%B0%A9%EC%8B%9D)
+- [커밋, Branch 컨벤션](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/%EC%BB%A4%EB%B0%8B,-Branch-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 - [코딩 컨벤션](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 

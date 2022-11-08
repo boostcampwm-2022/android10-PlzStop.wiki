@@ -8,9 +8,24 @@
 
 
 ## 그라운드룰 📚 
+- [팀 그라운드 룰](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
+- [데일리 스크럼, 코드쉐어 진행 방식](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC,-%EC%BD%94%EB%93%9C%EC%89%90%EC%96%B4-%EC%A7%84%ED%96%89-%EB%B0%A9%EC%8B%9D)
+
+- [커밋, Branch 컨벤션](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC,-%EC%BD%94%EB%93%9C%EC%89%90%EC%96%B4-%EC%A7%84%ED%96%89-%EB%B0%A9%EC%8B%9D)
+
+- [코딩 컨벤션](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+- [PR 컨벤션, PR 단위](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/PR-%EC%BB%A8%EB%B2%A4%EC%85%98,-PR-%EB%8B%A8%EC%9C%84)
 
 ## 주차별 데모 발표 && 기술 공유 세션 📣
 
 ## 데일리 스크럼 📅 
-
+| Week | Day1 | Day2 | Day3 | Day4 | Day5 |
+|------|------|------|------|------|------|
+| Week 1 |[w1-d1]()|||||
+| Week 2 ||||||
+| Week 3 ||||||
+| Week 4 ||||||
+| Week 5 ||||||
+| Week 6 ||||||

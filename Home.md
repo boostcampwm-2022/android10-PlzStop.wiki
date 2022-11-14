@@ -21,11 +21,11 @@
 ## 주차별 데모 발표 && 기술 공유 세션 📣
 
 ## 데일리 스크럼 📅 
-| Week | Day1 | Day2 | Day3 | Day4 | Day5 |
-|------|------|------|------|------|------|
-| Week 1 ||[w1-d2](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#week1-day2-118%ED%99%94-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[w1-d3](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#week1-day3-119%EC%88%98-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[w1-d4](https://github.com/boostcampwm-2022/android10-PlzStop/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#week1-day4-1110%EB%AA%A9-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[w1-d5](https://github.com/boostcampwm-2022/android10-PlzStop/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#week1-day5-1111%EA%B8%88-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|
-| Week 2 ||||||
-| Week 3 ||||||
-| Week 4 ||||||
-| Week 5 ||||||
-| Week 6 ||||||
+| Week | Day1 | Day2 | Day3 | Day4 | Day5 | 회고 |
+|------|------|------|------|------|------|------|
+| Week 1 ||[w1-d2](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#week1-day2-118%ED%99%94-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[w1-d3](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#week1-day3-119%EC%88%98-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[w1-d4](https://github.com/boostcampwm-2022/android10-PlzStop/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#week1-day4-1110%EB%AA%A9-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[w1-d5](https://github.com/boostcampwm-2022/android10-PlzStop/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#week1-day5-1111%EA%B8%88-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[w1-회고](https://github.com/boostcampwm-2022/android10-PlzStop/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EA%B3%A0#1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)|
+| Week 2 |||||||
+| Week 3 |||||||
+| Week 4 |||||||
+| Week 5 |||||||
+| Week 6 |||||||

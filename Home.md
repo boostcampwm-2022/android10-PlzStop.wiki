@@ -18,6 +18,8 @@
 
 - [PR 컨벤션, PR 단위](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/PR-%EC%BB%A8%EB%B2%A4%EC%85%98,-PR-%EB%8B%A8%EC%9C%84)
 
+- [개발 환경](https://github.com/boostcampwm-2022/android10-PlzStop/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
+
 ## 주차별 데모 발표 && 기술 공유 세션 📣
 
 ## 데일리 스크럼 📅 

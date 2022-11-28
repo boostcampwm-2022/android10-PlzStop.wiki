@@ -21,7 +21,7 @@
 - [개발 환경](https://github.com/boostcampwm-2022/android10-PlzStop/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
 
 ## 팀 노션 ✏️ 
-[TroubleShooter 노션] (https://www.notion.so/boostcamp-group-project/Group-Project-3e69895782874e108c89d66f89041dd4)
+[TroubleShooter 노션](https://www.notion.so/boostcamp-group-project/Group-Project-3e69895782874e108c89d66f89041dd4)
 
 ## 데일리 스크럼 📅 
 | Week | Day1 | Day2 | Day3 | Day4 | Day5 | 회고 |

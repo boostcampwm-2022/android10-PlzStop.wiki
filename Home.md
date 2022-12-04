@@ -6,6 +6,12 @@
 |<img src="https://user-images.githubusercontent.com/74500793/200560529-5c77f1a6-bcdc-4517-a13f-1f274683f530.png" width="150" height="150">|<img src="https://user-images.githubusercontent.com/74500793/200560658-e61ebec8-5e5d-42cf-9a65-a9f34bbebde7.png" width="150" height="150">|<img src="https://user-images.githubusercontent.com/74500793/200560030-6b96b399-e1c0-40d9-8901-2a959d437ab5.png" width="150" height="150">|<img src="https://user-images.githubusercontent.com/74500793/200560802-28af2528-a1e9-48cb-9e5e-889793bb53bb.png" width="150" height="150">|
 |[@koreatlwls](https://github.com/koreatlwls)| [@DoTheBestMayB](https://github.com/DoTheBestMayB) |[@jeeminimini](https://github.com/jeeminimini)|[@khcho226](https://github.com/khcho226)|
 
+## 기술 공유 ⛏
+
+- [김시진](https://www.notion.so/boostcamp-group-project/29c05d54a8b747119723bf3d58dda871)
+- [이종성](https://www.notion.so/boostcamp-group-project/b704a98121e5401e8c963ac726b004f9)
+- [이지민](https://www.notion.so/boostcamp-group-project/8a89a75bb58f44eda62b920eba9fe2e0)
+- [조경현](https://www.notion.so/boostcamp-group-project/4f8577ecd05445e2906354a339f4f98c)
 
 ## 그라운드룰 📚 
 - [팀 그라운드 룰](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)

@@ -8,10 +8,15 @@
 
 ## 기술 공유 ⛏
 
-- [김시진](https://www.notion.so/boostcamp-group-project/29c05d54a8b747119723bf3d58dda871)
-- [이종성](https://www.notion.so/boostcamp-group-project/b704a98121e5401e8c963ac726b004f9)
-- [이지민](https://www.notion.so/boostcamp-group-project/8a89a75bb58f44eda62b920eba9fe2e0)
-- [조경현](https://www.notion.so/boostcamp-group-project/4f8577ecd05445e2906354a339f4f98c)
+### 김시진
+
+### 이종성   
+
+### 이지민 
+- [Hilt와 TMap을 함께 사용할 때 발생했던 Context 이슈](https://github.com/boostcampwm-2022/android10-PlzStop/wiki/Hilt%EC%99%80-TMap%EC%9D%84-%ED%95%A8%EA%BB%98-%EC%82%AC%EC%9A%A9%ED%95%A0-%EB%95%8C-%EB%B0%9C%EC%83%9D%ED%96%88%EB%8D%98-Context-%EC%9D%B4%EC%8A%88)    
+- [Background Location Tracking](https://github.com/boostcampwm-2022/android10-PlzStop/wiki/Background-Location-Tracking)
+
+### 조경현
 
 ## 그라운드룰 📚 
 - [팀 그라운드 룰](https://github.com/boostcampwm-2022/android10-TroubleShooter/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)

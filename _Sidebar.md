@@ -4,7 +4,9 @@
 **이종성**   
 
 **이지민**   
-[Hilt와 TMap을 함께 사용할 때 발생했던 Context 이슈](https://github.com/boostcampwm-2022/android10-PlzStop/wiki/Hilt%EC%99%80-TMap%EC%9D%84-%ED%95%A8%EA%BB%98-%EC%82%AC%EC%9A%A9%ED%95%A0-%EB%95%8C-%EB%B0%9C%EC%83%9D%ED%96%88%EB%8D%98-Context-%EC%9D%B4%EC%8A%88)
+
+- [Hilt와 TMap을 함께 사용할 때 발생했던 Context 이슈](https://github.com/boostcampwm-2022/android10-PlzStop/wiki/Hilt%EC%99%80-TMap%EC%9D%84-%ED%95%A8%EA%BB%98-%EC%82%AC%EC%9A%A9%ED%95%A0-%EB%95%8C-%EB%B0%9C%EC%83%9D%ED%96%88%EB%8D%98-Context-%EC%9D%B4%EC%8A%88)    
+- [Background Location Tracking](https://github.com/boostcampwm-2022/android10-PlzStop/wiki/Background-Location-Tracking)
 
 **조경현**   
 

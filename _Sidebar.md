@@ -1,3 +1,7 @@
+## 발표 자료
+- [시연 영상](https://youtu.be/U1i6KJxiKF0)    
+- [발표 영상](https://youtu.be/2ZJzXYeGb7k)
+
 ## 기술 공유
 **김시진**   
 

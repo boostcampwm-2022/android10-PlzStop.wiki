@@ -1,9 +1,11 @@
 ## 기술 공유
+**김시진**   
 
-- [김시진](https://www.notion.so/boostcamp-group-project/29c05d54a8b747119723bf3d58dda871)
-- [이종성](https://www.notion.so/boostcamp-group-project/b704a98121e5401e8c963ac726b004f9)
-- [이지민](https://www.notion.so/boostcamp-group-project/8a89a75bb58f44eda62b920eba9fe2e0)
-- [조경현](https://www.notion.so/boostcamp-group-project/4f8577ecd05445e2906354a339f4f98c)
+**이종성**   
+
+**이지민**   
+
+**조경현**   
 
 ## PlzStop
 - [팀 노션](https://github.com/boostcampwm-2022/android10-PlzStop/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC,-%EC%BD%94%EB%93%9C%EC%89%90%EC%96%B4-%EC%A7%84%ED%96%89-%EB%B0%A9%EC%8B%9D)

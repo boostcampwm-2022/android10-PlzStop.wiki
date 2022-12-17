@@ -5,6 +5,14 @@
 ## 기술 공유
 **김시진**   
 
+- [Plz Stop을 구현하면서 공부한 내용](https://www.notion.so/boostcamp-group-project/29c05d54a8b747119723bf3d58dda871)
+- [알람 기능을 fancy하게 구현하기까지의 story](https://www.notion.so/fancy-story-22e725d7a422448d98c684ba24af98bc)
+- [Repository 패턴이 알고싶다](https://www.notion.so/Repository-ceace0ad47cb4315816a42295f6ce6aa)
+- [DataStore 너 혹시 뭐 돼?](https://www.notion.so/DataStore-2873518f020e47cba3be63dd9d5cb31b)
+- [Flow SingleEvent](https://www.notion.so/Flow-SingleEvent-7b5c3f76cc574d15a8bc8fbf3a6c9941)
+- [Flow Debounce로 API 요청을 줄여보자](https://www.notion.so/Flow-Debounce-API-2d63c0164dcd44aebccdbce021d0e4cc)
+- [WorkManager 뿌셔뿌셔](https://www.notion.so/WorkManager-5c5458a7f9be4091aa82b492419703d7)
+
 **이종성**   
 
 **이지민**   

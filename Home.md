@@ -14,7 +14,7 @@
 
 ### 김시진
 - [Plz Stop을 구현하면서 공부한 내용](https://www.notion.so/boostcamp-group-project/29c05d54a8b747119723bf3d58dda871)
-- [알람 기능을 fancy하게 구현하기까지의 story](https://www.notion.so/boostcamp-wm/fancy-story-1a741f8ea8434ff1a75ba374e504d97e)
+- [알람 기능을 fancy하게 구현하기까지의 story](https://github.com/boostcampwm-2022/android10-PlzStop/wiki/%EC%95%8C%EB%9E%8C-%EA%B8%B0%EB%8A%A5%EC%9D%84-fancy%ED%95%98%EA%B2%8C-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0-%EA%B9%8C%EC%A7%80%EC%9D%98-story)
 - [DataStore 너 혹시 뭐 돼?](https://www.notion.so/boostcamp-wm/DataStore-241d2039703841b394141ca564e3e362)
 - [Flow SingleEvent](https://www.notion.so/boostcamp-wm/Flow-SingleEvent-45ed9a9f35564b3abd774adceb5bc567)
 - [Flow Debounce로 API 요청을 줄여보자](https://www.notion.so/boostcamp-wm/Flow-Debounce-API-8020ffd375ff40c79a584c0a5fdbbf21)

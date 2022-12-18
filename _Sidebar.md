@@ -14,6 +14,9 @@
 - [WorkManager 뿌셔뿌셔](https://www.notion.so/WorkManager-5c5458a7f9be4091aa82b492419703d7)
 
 **이종성**   
+- [⏳ 오지 않는 막차 시간을 찾아서](https://boostcamp-group-project.notion.site/036f53cdf0dc4649afec25f02df187ca)
+- [🙄 NavGraphViewModel을 사용하게 된 이유](https://boostcamp-group-project.notion.site/NavGraphViewModel-7af16374c0e84a2e9963e301d1d15122)
+- [❤ 공식 문서 말을 잘 들어야 하는 이유 with setGraph](https://boostcamp-group-project.notion.site/df82c952b6d4480f9158301b930ab4dd)
 
 **이지민**   
 

@@ -26,7 +26,7 @@
 **조경현**   
 
 ## PlzStop
-- [팀 노션](https://github.com/boostcampwm-2022/android10-PlzStop/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC,-%EC%BD%94%EB%93%9C%EC%89%90%EC%96%B4-%EC%A7%84%ED%96%89-%EB%B0%A9%EC%8B%9D)
+- [팀 노션](https://www.notion.so/boostcamp-group-project/Trouble-Shooter-3e69895782874e108c89d66f89041dd4)
 - [와이어 프레임](https://www.figma.com/file/BC16kvwiuTuTS9FbQX0e2Y/TroubleShooter?node-id=0%3A1)
 - [Feature List](https://docs.google.com/spreadsheets/d/10tnF22pZwpyax79YpPzYxmu4cH22HNbalMR9cV58AiE/edit#gid=818272064)
 
